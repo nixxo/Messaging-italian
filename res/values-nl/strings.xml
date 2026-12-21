@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <!-- 
     Copyright (C) 2015 The Android Open Source Project
 
@@ -13,10 +13,7 @@
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
- -->
-
-<resources xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+ --><resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name" msgid="3062916848713424329">"Berichten"</string>
     <string name="share_intent_label" msgid="6920483598866144717">"Berichten"</string>
     <string name="share_intent_activity_label" msgid="2939454246983196756">"Gesprek selecteren"</string>
@@ -36,16 +33,16 @@
     <string name="posted_just_now" msgid="6632467048088811568">"Zojuist"</string>
     <string name="posted_now" msgid="867560789350406701">"Nu"</string>
     <plurals name="num_minutes_ago" formatted="false" msgid="4085627474543076735">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> min.</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> min.</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> min.</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> min.</item>
     </plurals>
     <plurals name="num_hours_ago" formatted="false" msgid="8010868301590914325">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> uur</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> uur</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> uur</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> uur</item>
     </plurals>
     <plurals name="num_days_ago" formatted="false" msgid="8753803762044567843">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> dagen</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> dag</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> dagen</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> dag</item>
     </plurals>
     <string name="class_0_message_activity" msgid="4603850264073169854">"Berichtklasse 0"</string>
     <string name="save" msgid="5081141452059463572">"Opslaan"</string>
@@ -74,14 +71,14 @@
     <string name="notification_send_failures_line1_singular" msgid="6783835440207655217">"Bericht niet verzonden"</string>
     <string name="notification_send_failures_line1_plural" msgid="7228944748028969272">"Sommige berichten niet verzonden in Berichten"</string>
     <plurals name="notification_send_failures" formatted="false" msgid="6938919932879650691">
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> berichten in <xliff:g id="CONVERSATIONS">%d</xliff:g> gesprekken</item>
-      <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> berichten in één gesprek</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> berichten in <xliff:g id="CONVERSATIONS">%d</xliff:g> gesprekken</item>
+        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> berichten in één gesprek</item>
     </plurals>
     <string name="notification_download_failures_line1_singular" msgid="4424772073720626885">"Bericht niet gedownload"</string>
     <string name="notification_download_failures_line1_plural" msgid="1697982467160426345">"Sommige berichten zijn niet gedownload in Berichten"</string>
     <plurals name="notification_download_failures" formatted="false" msgid="5341490525457911398">
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> berichten in <xliff:g id="CONVERSATIONS">%d</xliff:g> gesprekken</item>
-      <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> berichten in één gesprek</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> berichten in <xliff:g id="CONVERSATIONS">%d</xliff:g> gesprekken</item>
+        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> berichten in één gesprek</item>
     </plurals>
     <string name="notification_emergency_send_failure_line1" msgid="6311715277789488996">"Bericht naar <xliff:g id="NUMBER">%1$s</xliff:g> niet verzonden"</string>
     <string name="notification_emergency_send_failure_line2" msgid="6461481033351036996">"Bel de hulpdiensten. Uw sms aan <xliff:g id="NUMBER">%1$s</xliff:g> kan momenteel niet worden afgeleverd."</string>
@@ -99,8 +96,8 @@
     <string name="delete_message_confirmation_dialog_text" msgid="3952533622691031375">"Deze actie kan niet ongedaan worden gemaakt."</string>
     <string name="delete_message_confirmation_button" msgid="3888584614972573382">"Verwijderen"</string>
     <plurals name="delete_conversations_confirmation_dialog_title" formatted="false" msgid="2285567882353326800">
-      <item quantity="other">Deze gesprekken verwijderen?</item>
-      <item quantity="one">Dit gesprek verwijderen?</item>
+        <item quantity="other">Deze gesprekken verwijderen?</item>
+        <item quantity="one">Dit gesprek verwijderen?</item>
     </plurals>
     <string name="delete_conversation_confirmation_button" msgid="744574085809600863">"Verwijderen"</string>
     <string name="delete_conversation_decline_button" msgid="5470021965641900456">"Annuleren"</string>
@@ -114,16 +111,16 @@
     <string name="notification_download_mms" msgid="6206807985355359528">"Downloaden"</string>
     <string name="notification_reply_prompt" msgid="1836023392294480241">"Beantwoorden"</string>
     <plurals name="wearable_participant_count" formatted="false" msgid="3037889420270036143">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> deelnemers</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> deelnemer</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> deelnemers</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> deelnemer</item>
     </plurals>
     <string name="unknown_self_participant" msgid="3186565052350548852">"Ik"</string>
     <string name="archived_toast_message" msgid="8109348891515322512">"<xliff:g id="COUNT">%d</xliff:g> gearchiveerd"</string>
     <string name="unarchived_toast_message" msgid="5010777423084203833">"<xliff:g id="COUNT">%d</xliff:g> teruggezet uit archief"</string>
     <string name="toast_after_setting_default_sms_app" msgid="2923745971897322476">"Berichten is ingesteld als de standaard sms-app"</string>
     <plurals name="attachment_preview_close_content_description" formatted="false" msgid="5631719319690969981">
-      <item quantity="other">Bijlagen verwijderen</item>
-      <item quantity="one">Bijlage verwijderen</item>
+        <item quantity="other">Bijlagen verwijderen</item>
+        <item quantity="one">Bijlage verwijderen</item>
     </plurals>
     <string name="audio_attachment_content_description" msgid="499334244765270108">"Audiobijlage"</string>
     <string name="audio_play_content_description" msgid="4932509227281251607">"Audiobijlage afspelen"</string>
@@ -146,28 +143,28 @@
     <string name="camera_switch_camera_facing" msgid="1566112129296559159">"Schakelen tussen camera aan voorzijde en camera aan achterzijde"</string>
     <string name="photo_view_activity_title" msgid="6556006393051918135">"Foto\'s in Berichten"</string>
     <plurals name="photos_saved_to_album" formatted="false" msgid="7529478299745446838">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> foto\'s opgeslagen in het album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> foto opgeslagen in het album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> foto\'s opgeslagen in het album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> foto opgeslagen in het album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="videos_saved_to_album" formatted="false" msgid="6821121808257576788">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> video\'s opgeslagen in het album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> video opgeslagen in het album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> video\'s opgeslagen in het album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> video opgeslagen in het album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_album" formatted="false" msgid="8407480699515308929">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> bijlagen opgeslagen in het album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> bijlage opgeslagen in het album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> bijlagen opgeslagen in het album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> bijlage opgeslagen in het album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_downloads" formatted="false" msgid="1886864019411801995">
-      <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> bijlagen opgeslagen in \"Downloads\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> bijlage opgeslagen in \"Downloads\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> bijlagen opgeslagen in \"Downloads\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> bijlage opgeslagen in \"Downloads\"</item>
     </plurals>
     <plurals name="attachments_saved" formatted="false" msgid="6925000482183379648">
-      <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> bijlagen opgeslagen</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> bijlage opgeslagen</item>
+        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> bijlagen opgeslagen</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> bijlage opgeslagen</item>
     </plurals>
     <plurals name="attachment_save_error" formatted="false" msgid="2068837227090109833">
-      <item quantity="other">Kan <xliff:g id="QUANTITY_1">%d</xliff:g> bijlagen niet opslaan</item>
-      <item quantity="one">Kan <xliff:g id="QUANTITY_0">%d</xliff:g> bijlage niet opslaan</item>
+        <item quantity="other">Kan <xliff:g id="QUANTITY_1">%d</xliff:g> bijlagen niet opslaan</item>
+        <item quantity="one">Kan <xliff:g id="QUANTITY_0">%d</xliff:g> bijlage niet opslaan</item>
     </plurals>
     <string name="attachment_file_description" msgid="3056972820372291694">"Opgeslagen mms-bijlage"</string>
     <string name="settings_activity_title" msgid="3380813834835334258">"Instellingen"</string>
@@ -185,7 +182,7 @@
     <string name="group_mms_pref_title" msgid="6553612309209383106">"Groepsberichten"</string>
     <string name="sms_disabled_pref_title" msgid="6352764741524717132">"Standaard sms-app"</string>
     <!-- no translation found for default_sms_app (3907546126124760465) -->
-    <skip />
+    <skip/>
     <string name="mms_phone_number_pref_title" msgid="5445275222817760638">"Uw telefoonnummer"</string>
     <string name="unknown_phone_number_pref_display_value" msgid="5191326096424554297">"Onbekend"</string>
     <string name="send_sound_pref_title" msgid="6284747469983942370">"Geluiden voor uitgaand bericht"</string>
@@ -226,8 +223,8 @@
     <string name="failed_loading_vcard" msgid="7711070643740368402">"Kan visitekaartje niet laden"</string>
     <string name="vcard_tap_hint" msgid="4940284329175200952">"Contactkaart weergeven"</string>
     <plurals name="vcard_multiple_display_name" formatted="false" msgid="2884224435488996028">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> contacten</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> contact</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> contacten</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> contact</item>
     </plurals>
     <string name="vcard_detail_activity_title" msgid="591540798943754991">"Visitekaartjes"</string>
     <string name="vcard_detail_birthday_label" msgid="7196021537629120021">"Verjaardag"</string>
@@ -322,4 +319,11 @@
     <string name="video_attachment_limit_exceeded_when_sending" msgid="8545536951461996462">"U kunt slechts één video verzenden per bericht. Verwijder extra video\'s en probeer het opnieuw."</string>
     <string name="attachment_limit_reached_send_anyway" msgid="2348790618093735551">"Toch verzenden"</string>
     <string name="conversation_creation_failure" msgid="8597624563218724441">"Kan gesprek niet starten"</string>
+    <string name="email_sms_mms_dump_file_subject" translatable="false">SMS dump file</string>
+    <string name="email_sms_mms_dump_file_chooser_title" translatable="false">Email SMS dump</string>
+    <string name="load_sms_mms_from_dump_file_dialog_title" translatable="false">Load dump file</string>
+    <string name="email_sms_mms_from_dump_file_dialog_title" translatable="false">Email dump file</string>
+    <string name="debug_sub_id_spinner_text" translatable="false">SUB Id</string>
+    <string name="debug_mms_config_title" translatable="false">MMS Config</string>
+    <string name="debug_mms_config_empty_value" translatable="false">Empty</string>
 </resources>

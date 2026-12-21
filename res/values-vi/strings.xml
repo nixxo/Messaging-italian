@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <!-- 
     Copyright (C) 2015 The Android Open Source Project
 
@@ -13,10 +13,7 @@
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
- -->
-
-<resources xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+ --><resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name" msgid="3062916848713424329">"Nhắn tin"</string>
     <string name="share_intent_label" msgid="6920483598866144717">"Nhắn tin"</string>
     <string name="share_intent_activity_label" msgid="2939454246983196756">"Chọn cuộc hội thoại"</string>
@@ -36,16 +33,16 @@
     <string name="posted_just_now" msgid="6632467048088811568">"Vừa đăng"</string>
     <string name="posted_now" msgid="867560789350406701">"Hiện tại"</string>
     <plurals name="num_minutes_ago" formatted="false" msgid="4085627474543076735">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> phút</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> phút</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> phút</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> phút</item>
     </plurals>
     <plurals name="num_hours_ago" formatted="false" msgid="8010868301590914325">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> giờ</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> giờ</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> giờ</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> giờ</item>
     </plurals>
     <plurals name="num_days_ago" formatted="false" msgid="8753803762044567843">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> ngày</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> ngày</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> ngày</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> ngày</item>
     </plurals>
     <string name="class_0_message_activity" msgid="4603850264073169854">"Thông báo hạng 0"</string>
     <string name="save" msgid="5081141452059463572">"Lưu"</string>
@@ -74,14 +71,14 @@
     <string name="notification_send_failures_line1_singular" msgid="6783835440207655217">"Không gửi được tin nhắn"</string>
     <string name="notification_send_failures_line1_plural" msgid="7228944748028969272">"Không gửi được một số tin nhắn trong Nhắn tin"</string>
     <plurals name="notification_send_failures" formatted="false" msgid="6938919932879650691">
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> tin nhắn trong <xliff:g id="CONVERSATIONS">%d</xliff:g> cuộc trò chuyện</item>
-      <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> tin nhắn trong một cuộc trò chuyện</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> tin nhắn trong <xliff:g id="CONVERSATIONS">%d</xliff:g> cuộc trò chuyện</item>
+        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> tin nhắn trong một cuộc trò chuyện</item>
     </plurals>
     <string name="notification_download_failures_line1_singular" msgid="4424772073720626885">"Không tải xuống được tin nhắn"</string>
     <string name="notification_download_failures_line1_plural" msgid="1697982467160426345">"Không tải xuống được một số tin nhắn trong Nhắn tin"</string>
     <plurals name="notification_download_failures" formatted="false" msgid="5341490525457911398">
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> tin nhắn trong <xliff:g id="CONVERSATIONS">%d</xliff:g> cuộc trò chuyện</item>
-      <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> tin nhắn trong một cuộc trò chuyện</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> tin nhắn trong <xliff:g id="CONVERSATIONS">%d</xliff:g> cuộc trò chuyện</item>
+        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> tin nhắn trong một cuộc trò chuyện</item>
     </plurals>
     <string name="notification_emergency_send_failure_line1" msgid="6311715277789488996">"Tin nhắn tới <xliff:g id="NUMBER">%1$s</xliff:g> chưa được gửi"</string>
     <string name="notification_emergency_send_failure_line2" msgid="6461481033351036996">"Vui lòng thực hiện cuộc gọi thoại tới các dịch vụ khẩn cấp. Chúng tôi hiện không thể gửi tin nhắn văn bản của bạn tới <xliff:g id="NUMBER">%1$s</xliff:g>."</string>
@@ -99,8 +96,8 @@
     <string name="delete_message_confirmation_dialog_text" msgid="3952533622691031375">"Không thể hoàn tác tác vụ này."</string>
     <string name="delete_message_confirmation_button" msgid="3888584614972573382">"Xóa"</string>
     <plurals name="delete_conversations_confirmation_dialog_title" formatted="false" msgid="2285567882353326800">
-      <item quantity="other">Xóa những cuộc trò chuyện này?</item>
-      <item quantity="one">Xóa cuộc trò chuyện này?</item>
+        <item quantity="other">Xóa những cuộc trò chuyện này?</item>
+        <item quantity="one">Xóa cuộc trò chuyện này?</item>
     </plurals>
     <string name="delete_conversation_confirmation_button" msgid="744574085809600863">"Xóa"</string>
     <string name="delete_conversation_decline_button" msgid="5470021965641900456">"Hủy"</string>
@@ -114,16 +111,16 @@
     <string name="notification_download_mms" msgid="6206807985355359528">"Tải xuống"</string>
     <string name="notification_reply_prompt" msgid="1836023392294480241">"Trả lời"</string>
     <plurals name="wearable_participant_count" formatted="false" msgid="3037889420270036143">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> người tham gia</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> người tham gia</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> người tham gia</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> người tham gia</item>
     </plurals>
     <string name="unknown_self_participant" msgid="3186565052350548852">"Tôi"</string>
     <string name="archived_toast_message" msgid="8109348891515322512">"Đã lưu trữ <xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="unarchived_toast_message" msgid="5010777423084203833">"Đã hủy lưu trữ <xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="toast_after_setting_default_sms_app" msgid="2923745971897322476">"Đã đặt thành công Nhắn tin là ứng dụng SMS mặc định."</string>
     <plurals name="attachment_preview_close_content_description" formatted="false" msgid="5631719319690969981">
-      <item quantity="other">Hủy tệp đính kèm</item>
-      <item quantity="one">Hủy tệp đính kèm</item>
+        <item quantity="other">Hủy tệp đính kèm</item>
+        <item quantity="one">Hủy tệp đính kèm</item>
     </plurals>
     <string name="audio_attachment_content_description" msgid="499334244765270108">"Tệp âm thanh đính kèm"</string>
     <string name="audio_play_content_description" msgid="4932509227281251607">"Phát tệp âm thanh đính kèm"</string>
@@ -146,28 +143,28 @@
     <string name="camera_switch_camera_facing" msgid="1566112129296559159">"Chuyển đổi giữa máy ảnh trước và sau"</string>
     <string name="photo_view_activity_title" msgid="6556006393051918135">"Ảnh trong Nhắn tin"</string>
     <plurals name="photos_saved_to_album" formatted="false" msgid="7529478299745446838">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> ảnh đã được lưu vào album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> ảnh đã được lưu vào album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> ảnh đã được lưu vào album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> ảnh đã được lưu vào album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="videos_saved_to_album" formatted="false" msgid="6821121808257576788">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> video đã được lưu vào album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> video đã được lưu vào album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> video đã được lưu vào album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> video đã được lưu vào album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_album" formatted="false" msgid="8407480699515308929">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> tệp đính kèm đã được lưu vào album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm đã được lưu vào album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> tệp đính kèm đã được lưu vào album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm đã được lưu vào album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_downloads" formatted="false" msgid="1886864019411801995">
-      <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> tệp đính kèm đã được lưu vào \"Nội dung tải xuống\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm đã được lưu vào \"Nội dung tải xuống\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> tệp đính kèm đã được lưu vào \"Nội dung tải xuống\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm đã được lưu vào \"Nội dung tải xuống\"</item>
     </plurals>
     <plurals name="attachments_saved" formatted="false" msgid="6925000482183379648">
-      <item quantity="other">Đã lưu <xliff:g id="QUANTITY_1">%d</xliff:g> tệp đính kèm</item>
-      <item quantity="one">Đã lưu <xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm</item>
+        <item quantity="other">Đã lưu <xliff:g id="QUANTITY_1">%d</xliff:g> tệp đính kèm</item>
+        <item quantity="one">Đã lưu <xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm</item>
     </plurals>
     <plurals name="attachment_save_error" formatted="false" msgid="2068837227090109833">
-      <item quantity="other">Không thể lưu <xliff:g id="QUANTITY_1">%d</xliff:g> tệp đính kèm</item>
-      <item quantity="one">Không thể lưu <xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm</item>
+        <item quantity="other">Không thể lưu <xliff:g id="QUANTITY_1">%d</xliff:g> tệp đính kèm</item>
+        <item quantity="one">Không thể lưu <xliff:g id="QUANTITY_0">%d</xliff:g> tệp đính kèm</item>
     </plurals>
     <string name="attachment_file_description" msgid="3056972820372291694">"Đã lưu tệp đính kèm MMS"</string>
     <string name="settings_activity_title" msgid="3380813834835334258">"Cài đặt"</string>
@@ -185,7 +182,7 @@
     <string name="group_mms_pref_title" msgid="6553612309209383106">"Nhắn tin theo nhóm"</string>
     <string name="sms_disabled_pref_title" msgid="6352764741524717132">"Ứng dụng SMS mặc định"</string>
     <!-- no translation found for default_sms_app (3907546126124760465) -->
-    <skip />
+    <skip/>
     <string name="mms_phone_number_pref_title" msgid="5445275222817760638">"Số điện thoại của bạn"</string>
     <string name="unknown_phone_number_pref_display_value" msgid="5191326096424554297">"Không xác định"</string>
     <string name="send_sound_pref_title" msgid="6284747469983942370">"Âm thanh tin nhắn đi"</string>
@@ -226,8 +223,8 @@
     <string name="failed_loading_vcard" msgid="7711070643740368402">"Không thể tải danh thiếp"</string>
     <string name="vcard_tap_hint" msgid="4940284329175200952">"Xem thẻ liên hệ"</string>
     <plurals name="vcard_multiple_display_name" formatted="false" msgid="2884224435488996028">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> liên hệ</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> liên hệ</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> liên hệ</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> liên hệ</item>
     </plurals>
     <string name="vcard_detail_activity_title" msgid="591540798943754991">"Danh thiếp"</string>
     <string name="vcard_detail_birthday_label" msgid="7196021537629120021">"Ngày sinh"</string>
@@ -322,4 +319,11 @@
     <string name="video_attachment_limit_exceeded_when_sending" msgid="8545536951461996462">"Bạn chỉ có thể gửi một video cho mỗi tin nhắn. Hãy xóa các video khác rồi thử lại."</string>
     <string name="attachment_limit_reached_send_anyway" msgid="2348790618093735551">"Vẫn gửi"</string>
     <string name="conversation_creation_failure" msgid="8597624563218724441">"Không thể bắt đầu cuộc trò chuyện"</string>
+    <string name="email_sms_mms_dump_file_subject" translatable="false">SMS dump file</string>
+    <string name="email_sms_mms_dump_file_chooser_title" translatable="false">Email SMS dump</string>
+    <string name="load_sms_mms_from_dump_file_dialog_title" translatable="false">Load dump file</string>
+    <string name="email_sms_mms_from_dump_file_dialog_title" translatable="false">Email dump file</string>
+    <string name="debug_sub_id_spinner_text" translatable="false">SUB Id</string>
+    <string name="debug_mms_config_title" translatable="false">MMS Config</string>
+    <string name="debug_mms_config_empty_value" translatable="false">Empty</string>
 </resources>
