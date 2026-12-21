@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <!--
     Copyright (C) 2015 The Android Open Source Project
 
@@ -13,10 +13,7 @@
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
- -->
-
-<resources xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+ --><resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">"Messaggi"</string>
     <string name="share_intent_label">"Messaggi"</string>
     <string name="share_intent_activity_label">"Seleziona conversazione"</string>
@@ -30,7 +27,7 @@
     <string name="sms_warning_title">SMS non è privato</string>
     <string name="sms_warning_description">I messaggi di testo non sono criptati. Usa un\'applicazione con crittografia end-to-end per ogni cosa sensibile.</string>
     <string name="required_permissions_promo">"Messaggi richiede l\'autorizzazione per SMS, Telefono e Contatti."</string>
-    <string name="set_default_sms_app_procedure">Imposta <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> come applicazione SMS predefinita in Impostazioni > App > <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> > App SMS.</string>
+    <string name="set_default_sms_app_procedure">Imposta <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> come applicazione SMS predefinita in Impostazioni &gt; App &gt; <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> &gt; App SMS.</string>
     <string name="set_default_sms_app_procedure_description">Imposta <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> come applicazione SMS predefinita in Impostazioni, App, <xliff:g id="app_name" example="Messaging">%1$s</xliff:g>, App SMS.</string>
     <string name="missing_permissions_list">Ancora necessario: <xliff:g id="permissions" example="SMS, Contacts">%1$s</xliff:g></string>
     <string name="enable_permission_procedure">"Puoi modificare le autorizzazioni in Impostazioni &gt; Applicazioni &gt; Messaggi &gt; Autorizzazioni."</string>
@@ -69,16 +66,16 @@
     <string name="posted_just_now">"Adesso"</string>
     <string name="posted_now">"Ora"</string>
     <plurals name="num_minutes_ago" formatted="false">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> min</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> min</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> min</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> min</item>
     </plurals>
     <plurals name="num_hours_ago" formatted="false">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> ore</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> ora</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> ore</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> ora</item>
     </plurals>
     <plurals name="num_days_ago" formatted="false">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> giorni</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> giorno</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> giorni</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> giorno</item>
     </plurals>
     <string name="class_0_message_activity">"Messaggio classe 0"</string>
     <string name="save">"Salva"</string>
@@ -109,14 +106,14 @@
     <string name="notification_send_failures_line1_singular">"Messaggio non inviato"</string>
     <string name="notification_send_failures_line1_plural">"Alcuni messaggi non inviati in Messaggi"</string>
     <plurals name="notification_send_failures" formatted="false">
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> messaggi in <xliff:g id="CONVERSATIONS">%d</xliff:g> conversazioni</item>
-      <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> messaggi in una conversazione</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> messaggi in <xliff:g id="CONVERSATIONS">%d</xliff:g> conversazioni</item>
+        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> messaggi in una conversazione</item>
     </plurals>
     <string name="notification_download_failures_line1_singular">"Messaggio non scaricato"</string>
     <string name="notification_download_failures_line1_plural">"Alcuni messaggi non scaricati in Messaggi"</string>
     <plurals name="notification_download_failures" formatted="false">
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> messaggi in <xliff:g id="CONVERSATIONS">%d</xliff:g> conversazioni</item>
-      <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> messaggi in una conversazione</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> messaggi in <xliff:g id="CONVERSATIONS">%d</xliff:g> conversazioni</item>
+        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> messaggi in una conversazione</item>
     </plurals>
     <string name="notification_emergency_send_failure_line1">"Messaggio al numero <xliff:g id="NUMBER">%1$s</xliff:g> non inviato"</string>
     <string name="notification_emergency_send_failure_line2">"Effettua una chiamata vocale al numero di emergenza. Al momento non è possibile recapitare l\'SMS al numero <xliff:g id="NUMBER">%1$s</xliff:g>."</string>
@@ -127,7 +124,6 @@
     <string name="more_options">Altre opzioni</string>
     <string name="action_menu_show_archived">"Archiviate"</string>
     <string name="action_delete">"Elimina"</string>
-
     <string name="action_archive">Archivia</string>
     <string name="action_unarchive">"Annulla archiviazione"</string>
     <string name="action_pin">Fissa</string>
@@ -139,8 +135,8 @@
     <string name="delete_message_confirmation_dialog_text">"L\'operazione non può essere annullata."</string>
     <string name="delete_message_confirmation_button">"Elimina"</string>
     <plurals name="delete_conversations_confirmation_dialog_title" formatted="false">
-      <item quantity="other">Eliminare queste conversazioni?</item>
-      <item quantity="one">Eliminare questa conversazione?</item>
+        <item quantity="other">Eliminare queste conversazioni?</item>
+        <item quantity="one">Eliminare questa conversazione?</item>
     </plurals>
     <string name="delete_conversation_confirmation_button">"Elimina"</string>
     <string name="delete_conversation_decline_button">"Annulla"</string>
@@ -163,8 +159,8 @@
     <string name="notification_download_mms">"Scarica"</string>
     <string name="notification_reply_prompt">"Rispondi"</string>
     <plurals name="wearable_participant_count" formatted="false">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> partecipanti</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> participante</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> partecipanti</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> participante</item>
     </plurals>
     <string name="notification_retry_prompt">Riprova</string>
     <string name="unknown_self_participant">"Io"</string>
@@ -172,8 +168,8 @@
     <string name="unarchived_toast_message">"<xliff:g id="COUNT">%d</xliff:g> rimosse dall\'archivio"</string>
     <string name="toast_after_setting_default_sms_app">"Messaggi impostato correttamente come app predefinita per gli SMS."</string>
     <plurals name="attachment_preview_close_content_description" formatted="false">
-      <item quantity="other">Elimina allegati</item>
-      <item quantity="one">Elimina allegato</item>
+        <item quantity="other">Elimina allegati</item>
+        <item quantity="one">Elimina allegato</item>
     </plurals>
     <string name="audio_attachment_content_description">"Allegato audio"</string>
     <string name="audio_play_content_description">"Riproduci allegato audio"</string>
@@ -196,28 +192,28 @@
     <string name="camera_switch_camera_facing">"Passa dalla fotocamera frontale a quella posteriore e viceversa"</string>
     <string name="photo_view_activity_title">"Foto in Messaggi"</string>
     <plurals name="photos_saved_to_album" formatted="false">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> foto salvate nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> foto salvata nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> foto salvate nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> foto salvata nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="videos_saved_to_album" formatted="false">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> video salvati nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> video salvato nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> video salvati nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> video salvato nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_album" formatted="false">
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> allegati salvati nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> allegati salvati nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_downloads" formatted="false">
-      <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> allegati salvati in \"Download\"</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato in \"Download\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> allegati salvati in \"Download\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato in \"Download\"</item>
     </plurals>
     <plurals name="attachments_saved" formatted="false">
-      <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> allegati salvati</item>
-      <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato</item>
+        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> allegati salvati</item>
+        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato</item>
     </plurals>
     <plurals name="attachment_save_error" formatted="false">
-      <item quantity="other">Impossibile salvare <xliff:g id="QUANTITY_1">%d</xliff:g> allegati</item>
-      <item quantity="one">Impossibile salvare <xliff:g id="QUANTITY_0">%d</xliff:g> allegato</item>
+        <item quantity="other">Impossibile salvare <xliff:g id="QUANTITY_1">%d</xliff:g> allegati</item>
+        <item quantity="one">Impossibile salvare <xliff:g id="QUANTITY_0">%d</xliff:g> allegato</item>
     </plurals>
     <string name="photo_viewer_image_content_description">Allegato immagine</string>
     <string name="photo_viewer_load_error">Immagine non caricata</string>
@@ -240,7 +236,7 @@
     <string name="group_mms_pref_title">"Messaggi di gruppo"</string>
     <string name="sms_disabled_pref_title">"App SMS predefinita"</string>
     <!-- no translation found for default_sms_app (3907546126124760465) -->
-    <skip />
+    <skip/>
     <string name="mms_phone_number_pref_title">"Il tuo numero di telefono"</string>
     <string name="unknown_phone_number_pref_display_value">"Sconosciuto"</string>
     <string name="invalid_self_phone_number">Numero di telefono non valido. Prova il formato internazionale, iniziando con +.</string>
@@ -307,8 +303,8 @@
     <string name="failed_saving_vcard_to_contacts">Impossibile aggiungere contatto</string>
     <string name="vcard_tap_hint">"Visualizza scheda contatto"</string>
     <plurals name="vcard_multiple_display_name" formatted="false">
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> contatti</item>
-      <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> contatto</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> contatti</item>
+        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> contatto</item>
     </plurals>
     <string name="vcard_detail_activity_title">"Schede contatti"</string>
     <string name="vcard_detail_birthday_label">"Compleanno"</string>
@@ -479,4 +475,11 @@
     <string name="alerts_channel">Allerte</string>
     <string name="mark_as_read">Segna come letto</string>
     <string name="mark_as_unread">Segna come non letto</string>
+    <string name="email_sms_mms_dump_file_subject" translatable="false">SMS dump file</string>
+    <string name="email_sms_mms_dump_file_chooser_title" translatable="false">Email SMS dump</string>
+    <string name="load_sms_mms_from_dump_file_dialog_title" translatable="false">Load dump file</string>
+    <string name="email_sms_mms_from_dump_file_dialog_title" translatable="false">Email dump file</string>
+    <string name="debug_sub_id_spinner_text" translatable="false">SUB Id</string>
+    <string name="debug_mms_config_title" translatable="false">MMS Config</string>
+    <string name="debug_mms_config_empty_value" translatable="false">Empty</string>
 </resources>
