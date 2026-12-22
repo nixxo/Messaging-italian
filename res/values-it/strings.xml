@@ -30,9 +30,9 @@
     <string name="set_default_sms_app_procedure">Imposta <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> come applicazione SMS predefinita in Impostazioni &gt; App &gt; <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> &gt; App SMS.</string>
     <string name="set_default_sms_app_procedure_description">Imposta <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> come applicazione SMS predefinita in Impostazioni, App, <xliff:g id="app_name" example="Messaging">%1$s</xliff:g>, App SMS.</string>
     <string name="missing_permissions_list">Ancora necessario: <xliff:g id="permissions" example="SMS, Contacts">%1$s</xliff:g></string>
-    <string name="enable_permission_procedure">"Puoi modificare le autorizzazioni in Impostazioni &gt; Applicazioni &gt; Messaggi &gt; Autorizzazioni."</string>
-    <string name="enable_permission_procedure_description">"Puoi modificare le autorizzazioni in Impostazioni &gt; Applicazioni &gt; Messaggi &gt; Autorizzazioni."</string>
-    <string name="contact_list_send_to_text">"Invia a <xliff:g id="DESTINATION">%s</xliff:g>"</string>
+    <string name="enable_permission_procedure">Puoi modificare le autorizzazioni in Impostazioni &gt; Applicazioni &gt; <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> &gt; Autorizzazioni.</string>
+    <string name="enable_permission_procedure_description">Puoi modificare le autorizzazioni in Impostazioni, Applicazioni, <xliff:g id="app_name" example="Messaging">%1$s</xliff:g>, Autorizzazioni.</string>
+    <string name="contact_list_send_to_text">Invia a <xliff:g id="destination">%s</xliff:g></string>
     <string name="mediapicker_gallery_title">"Scegli foto"</string>
     <string name="conversation_message_select">Seleziona</string>
     <string name="conversation_message_select_message">Seleziona messaggio</string>
@@ -66,57 +66,57 @@
     <string name="posted_just_now">"Adesso"</string>
     <string name="posted_now">"Ora"</string>
     <plurals name="num_minutes_ago" formatted="false">
-        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> min</item>
-        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> min</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> min</item>
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> min</item>
     </plurals>
     <plurals name="num_hours_ago" formatted="false">
-        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> ore</item>
-        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> ora</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> ore</item>
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> ora</item>
     </plurals>
     <plurals name="num_days_ago" formatted="false">
-        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> giorni</item>
-        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> giorno</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> giorni</item>
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> giorno</item>
     </plurals>
     <string name="class_0_message_activity">"Messaggio classe 0"</string>
     <string name="save">"Salva"</string>
     <string name="sms_storage_low_title">"Spazio di archiviazione in esaurimento"</string>
     <string name="sms_storage_low_text">"Messaggi potrebbe non inviare o ricevere messaggi finché non si libererà spazio sul dispositivo."</string>
     <string name="sms_storage_low_notification_ticker">"Memoria per gli SMS scarsa. Potresti dover eliminare alcuni messaggi."</string>
-    <string name="incoming_text_sender_content_description">"Messaggio di <xliff:g id="SENDER">%s</xliff:g>"</string>
+    <string name="incoming_text_sender_content_description"><xliff:g id="sender">%s</xliff:g> ha detto</string>
     <string name="outgoing_text_sender_content_description">"Il tuo messaggio"</string>
-    <string name="incoming_sender_content_description">"Messaggio di <xliff:g id="SENDER">%s</xliff:g>"</string>
+    <string name="incoming_sender_content_description">Messaggio di <xliff:g id="sender">%s</xliff:g></string>
     <string name="outgoing_sender_content_description">"Hai inviato un messaggio"</string>
     <string name="message_status_sending">"Invio…"</string>
     <string name="message_status_send_failed">"Non inviato. Tocca per riprovare."</string>
     <string name="message_status_send_retrying">"Non inviato. Nuovo tentativo…"</string>
-    <string name="message_status_send_failed_emergency_number">"Effettua una chiamata vocale al numero di emergenza. Al momento non è possibile recapitare l\'SMS."</string>
+    <string name="message_status_send_failed_emergency_number">Effettua una chiamata vocale al numero di emergenza. Al momento non è possibile recapitare l\'SMS.</string>
     <string name="message_status_failed">"Operazione non riuscita"</string>
     <string name="message_title_manual_download">"Nuovo messaggio MMS da scaricare"</string>
     <string name="message_title_downloading">"Nuovo messaggio MMS"</string>
     <string name="message_title_download_failed">"Download non riuscito"</string>
     <string name="message_status_download_failed">"Tocca per riprovare"</string>
     <string name="message_status_download">"Tocca per scaricare"</string>
-    <string name="message_status_downloading">"Download..."</string>
+    <string name="message_status_downloading">Download…</string>
     <string name="message_status_download_error">"Messaggio scaduto o non disponibile"</string>
     <string name="message_title_download_secondary_user">MMS non disponibili per questo utente</string>
     <string name="message_status_download_secondary_user">Scaricali dall\'utente Proprietario</string>
-    <string name="mms_info">"dimensioni: <xliff:g id="MESSAGESIZE">%1$s</xliff:g>, scadenza: <xliff:g id="MESSAGEEXPIRE">%2$s</xliff:g>"</string>
+    <string name="mms_info">dimensioni: <xliff:g id="messageSize">%1$s</xliff:g>, scadenza: <xliff:g id="messageExpire">%2$s</xliff:g></string>
     <string name="unknown_sender">"Mittente sconosciuto"</string>
     <string name="delivered_status_content_description">"Recapitato"</string>
     <string name="notification_send_failures_line1_singular">"Messaggio non inviato"</string>
     <string name="notification_send_failures_line1_plural">"Alcuni messaggi non inviati in Messaggi"</string>
     <plurals name="notification_send_failures" formatted="false">
-        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> messaggi in <xliff:g id="CONVERSATIONS">%d</xliff:g> conversazioni</item>
-        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> messaggi in una conversazione</item>
+        <item quantity="other"><xliff:g id="messages">%d</xliff:g> messaggi in <xliff:g id="conversations">%d</xliff:g> conversazioni</item>
+        <item quantity="one"><xliff:g id="messages">%d</xliff:g> messaggi in una conversazione</item>
     </plurals>
     <string name="notification_download_failures_line1_singular">"Messaggio non scaricato"</string>
     <string name="notification_download_failures_line1_plural">"Alcuni messaggi non scaricati in Messaggi"</string>
     <plurals name="notification_download_failures" formatted="false">
-        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> messaggi in <xliff:g id="CONVERSATIONS">%d</xliff:g> conversazioni</item>
-        <item quantity="one"><xliff:g id="MESSAGES_0">%d</xliff:g> messaggi in una conversazione</item>
+        <item quantity="other"><xliff:g id="messages">%d</xliff:g> messaggi in <xliff:g id="conversations">%d</xliff:g> conversazioni</item>
+        <item quantity="one"><xliff:g id="messages">%d</xliff:g> messaggi in una conversazione</item>
     </plurals>
-    <string name="notification_emergency_send_failure_line1">"Messaggio al numero <xliff:g id="NUMBER">%1$s</xliff:g> non inviato"</string>
-    <string name="notification_emergency_send_failure_line2">"Effettua una chiamata vocale al numero di emergenza. Al momento non è possibile recapitare l\'SMS al numero <xliff:g id="NUMBER">%1$s</xliff:g>."</string>
+    <string name="notification_emergency_send_failure_line1">Messaggio al numero <xliff:g id="number">%1$s</xliff:g> non inviato</string>
+    <string name="notification_emergency_send_failure_line2">Effettua una chiamata vocale al numero di emergenza. Al momento non è possibile recapitare l\'SMS al numero <xliff:g id="numero">%1$s</xliff:g>.</string>
     <string name="camera_error_opening">"Fotocamera non disponibile"</string>
     <string name="camera_error_failure_taking_picture">"Impossibile scattare una foto"</string>
     <string name="back">"Indietro"</string>
@@ -159,13 +159,13 @@
     <string name="notification_download_mms">"Scarica"</string>
     <string name="notification_reply_prompt">"Rispondi"</string>
     <plurals name="wearable_participant_count" formatted="false">
-        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> partecipanti</item>
-        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> participante</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> partecipanti</item>
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> participante</item>
     </plurals>
     <string name="notification_retry_prompt">Riprova</string>
     <string name="unknown_self_participant">"Io"</string>
-    <string name="archived_toast_message">"<xliff:g id="COUNT">%d</xliff:g> archiviate"</string>
-    <string name="unarchived_toast_message">"<xliff:g id="COUNT">%d</xliff:g> rimosse dall\'archivio"</string>
+    <string name="archived_toast_message"><xliff:g id="count">%d</xliff:g> archiviate</string>
+    <string name="unarchived_toast_message"><xliff:g id="count">%d</xliff:g> rimosse dall\'archivio</string>
     <string name="toast_after_setting_default_sms_app">"Messaggi impostato correttamente come app predefinita per gli SMS."</string>
     <plurals name="attachment_preview_close_content_description" formatted="false">
         <item quantity="other">Elimina allegati</item>
@@ -174,46 +174,46 @@
     <string name="audio_attachment_content_description">"Allegato audio"</string>
     <string name="audio_play_content_description">"Riproduci allegato audio"</string>
     <string name="audio_pause_content_description">"Metti in pausa"</string>
-    <string name="incoming_message_announcement">"Messaggio da <xliff:g id="SENDER">%1$s</xliff:g>: <xliff:g id="MESSAGE">%2$s</xliff:g>."</string>
-    <string name="one_on_one_incoming_failed_message_prefix">"Messaggio di <xliff:g id="SENDER">%1$s</xliff:g> non recapitato: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="one_on_one_incoming_successful_message_prefix">"Messaggio di <xliff:g id="SENDER">%1$s</xliff:g>: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="one_on_one_outgoing_draft_message_prefix">"Messaggio per <xliff:g id="CONTACT">%1$s</xliff:g> non inviato: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="one_on_one_outgoing_sending_message_prefix">"Invio del messaggio a <xliff:g id="CONTACT">%1$s</xliff:g>: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="one_on_one_outgoing_failed_message_prefix">"Messaggio per <xliff:g id="CONTACT">%1$s</xliff:g> non recapitato: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="one_on_one_outgoing_successful_message_prefix">"Messaggio per <xliff:g id="CONTACT">%1$s</xliff:g>: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="group_incoming_failed_message_prefix">"Messaggio di <xliff:g id="SENDER">%1$s</xliff:g> non recapitato: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>. <xliff:g id="GROUPINFO">%4$s</xliff:g>."</string>
-    <string name="group_incoming_successful_message_prefix">"Messaggio di <xliff:g id="SENDER">%1$s</xliff:g>: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>. <xliff:g id="GROUPINFO">%4$s</xliff:g>."</string>
-    <string name="group_outgoing_draft_message_prefix">"Messaggio per <xliff:g id="GROUP">%1$s</xliff:g> non inviato: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="group_outgoing_sending_message_prefix">"Invio del messaggio a <xliff:g id="GROUP">%1$s</xliff:g>: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="group_outgoing_failed_message_prefix">"Messaggio per <xliff:g id="GROUP">%1$s</xliff:g> non recapitato: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
-    <string name="group_outgoing_successful_message_prefix">"Messaggio per <xliff:g id="GROUP">%1$s</xliff:g>: <xliff:g id="MESSAGE">%2$s</xliff:g>. Data/ora: <xliff:g id="TIME">%3$s</xliff:g>."</string>
+    <string name="incoming_message_announcement">Messaggio da <xliff:g id="sender">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g>.</string>
+    <string name="one_on_one_incoming_failed_message_prefix">Messaggio di <xliff:g id="sender">%1$s</xliff:g> non recapitato: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="one_on_one_incoming_successful_message_prefix">Messaggio di <xliff:g id="sender">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="one_on_one_outgoing_draft_message_prefix">Messaggio per <xliff:g id="contact">%1$s</xliff:g> non inviato: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="one_on_one_outgoing_sending_message_prefix">Invio del messaggio a <xliff:g id="contact">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="one_on_one_outgoing_failed_message_prefix">Messaggio per <xliff:g id="contact">%1$s</xliff:g> non recapitato: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="one_on_one_outgoing_successful_message_prefix">Messaggio per <xliff:g id="contact">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="group_incoming_failed_message_prefix">Messaggio di <xliff:g id="sender">%1$s</xliff:g> non recapitato: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>. <xliff:g id="groupInfo">%4$s</xliff:g>.</string>
+    <string name="group_incoming_successful_message_prefix">Messaggio di <xliff:g id="sender">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>. <xliff:g id="groupInfo">%4$s</xliff:g>.</string>
+    <string name="group_outgoing_draft_message_prefix">Messaggio per <xliff:g id="group">%1$s</xliff:g> non inviato: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="group_outgoing_sending_message_prefix">Invio del messaggio a <xliff:g id="group">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="group_outgoing_failed_message_prefix">Messaggio per <xliff:g id="group">%1$s</xliff:g> non recapitato: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
+    <string name="group_outgoing_successful_message_prefix">Messaggio per <xliff:g id="group">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g>. Data/ora: <xliff:g id="time">%3$s</xliff:g>.</string>
     <string name="failed_message_content_description">"Messaggio non recapitato. Tocca per riprovare."</string>
     <string name="delete_subject_content_description">"Elimina oggetto"</string>
     <string name="camera_switch_camera_facing">"Passa dalla fotocamera frontale a quella posteriore e viceversa"</string>
     <string name="photo_view_activity_title">"Foto in Messaggi"</string>
     <plurals name="photos_saved_to_album" formatted="false">
-        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> foto salvate nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> foto salvata nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="quantity">%d</xliff:g> foto salvate nell\'album \"<xliff:g id="albumName">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="quantity">%d</xliff:g> foto salvata nell\'album \"<xliff:g id="albumName">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="videos_saved_to_album" formatted="false">
-        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> video salvati nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> video salvato nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="quantity">%d</xliff:g> video salvati nell\'album \"<xliff:g id="albumName">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="quantity">%d</xliff:g> video salvato nell\'album \"<xliff:g id="albumName">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_album" formatted="false">
-        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> allegati salvati nell\'album \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato nell\'album \"<xliff:g id="ALBUMNAME_1">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="quantity">%d</xliff:g> allegati salvati nell\'album \"<xliff:g id="albumName">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="quantity">%d</xliff:g> allegato salvato nell\'album \"<xliff:g id="albumName">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_downloads" formatted="false">
-        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> allegati salvati in \"Download\"</item>
-        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato in \"Download\"</item>
+        <item quantity="other"><xliff:g id="quantity">%d</xliff:g> allegati salvati in \"Download\"</item>
+        <item quantity="one"><xliff:g id="quantity">%d</xliff:g> allegato salvato in \"Download\"</item>
     </plurals>
     <plurals name="attachments_saved" formatted="false">
-        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> allegati salvati</item>
-        <item quantity="one"><xliff:g id="QUANTITY_0">%d</xliff:g> allegato salvato</item>
+        <item quantity="other"><xliff:g id="quantity">%d</xliff:g> allegati salvati</item>
+        <item quantity="one"><xliff:g id="quantity">%d</xliff:g> allegato salvato</item>
     </plurals>
     <plurals name="attachment_save_error" formatted="false">
-        <item quantity="other">Impossibile salvare <xliff:g id="QUANTITY_1">%d</xliff:g> allegati</item>
-        <item quantity="one">Impossibile salvare <xliff:g id="QUANTITY_0">%d</xliff:g> allegato</item>
+        <item quantity="other">Impossibile salvare <xliff:g id="quantity">%d</xliff:g> allegati</item>
+        <item quantity="one">Impossibile salvare <xliff:g id="quantity">%d</xliff:g> allegato</item>
     </plurals>
     <string name="photo_viewer_image_content_description">Allegato immagine</string>
     <string name="photo_viewer_load_error">Immagine non caricata</string>
@@ -297,14 +297,14 @@
     <string name="subject_dialog_title">Soggetto</string>
     <string name="conversation_show_subject_field">Mostra Soggetto</string>
     <string name="conversation_switch_sims">Cambia SIM</string>
-    <string name="notification_subject">"<xliff:g id="SUBJECT_LABEL">%1$s</xliff:g><xliff:g id="MESSAGETEXT">%2$s</xliff:g>"</string>
+    <string name="notification_subject"><xliff:g id="subject_label">%1$s</xliff:g><xliff:g id="messageText">%2$s</xliff:g></string>
     <string name="loading_vcard">"Caricamento scheda contatto in corso"</string>
     <string name="failed_loading_vcard">"Impossibile caricare la scheda del contatto"</string>
     <string name="failed_saving_vcard_to_contacts">Impossibile aggiungere contatto</string>
     <string name="vcard_tap_hint">"Visualizza scheda contatto"</string>
     <plurals name="vcard_multiple_display_name" formatted="false">
-        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> contatti</item>
-        <item quantity="one"><xliff:g id="COUNT_0">%d</xliff:g> contatto</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> contatti</item>
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> contatto</item>
     </plurals>
     <string name="vcard_detail_activity_title">"Schede contatti"</string>
     <string name="vcard_detail_birthday_label">"Compleanno"</string>
@@ -325,7 +325,7 @@
     <string name="archived_conversation_list_empty_text">"Le conversazioni archiviate vengono visualizzate qui"</string>
     <string name="conversation_detail_no_selection_text">Nessuna conversazione selezionata</string>
     <string name="conversation_pane_title">Conversazione</string>
-    <string name="conversation_list_first_sync_text">"Caricamento conversazioni in corso..."</string>
+    <string name="conversation_list_first_sync_text">Caricamento conversazioni in corso…</string>
     <string name="conversation_list_start_chat">Inizia conversazione</string>
     <string name="conversation_list_scroll_to_top">Scorri all\'inizio</string>
     <string name="conversation_list_status_unread">Non lette</string>
@@ -351,8 +351,8 @@
     <string name="contact_list_empty_text">"Inserisci il nome o il numero di telefono di un contatto per iniziare un nuovo messaggio"</string>
     <string name="recipient_picker_no_results_text">Nessun contatto trovato</string>
     <string name="action_block">"Blocca"</string>
-    <string name="block_contact_title">"Blocca <xliff:g id="DESTINATION">%s</xliff:g>"</string>
-    <string name="unblock_contact_title">"Sblocca <xliff:g id="DESTINATION">%s</xliff:g>"</string>
+    <string name="block_contact_title">Blocca <xliff:g id="destination">%s</xliff:g></string>
+    <string name="unblock_contact_title">Sblocca <xliff:g id="destination">%s</xliff:g></string>
     <string name="conversation_blocked_banner_title">Bloccato</string>
     <string name="conversation_blocked_banner_message">Sblocca per ricevere messaggi da questo mittente</string>
     <string name="conversation_blocked_banner_action">Sblocca</string>
@@ -366,7 +366,7 @@
     <string name="snooze_chat_option_always">Sempre</string>
     <string name="snooze_chat_setting_title">Silenzia conversazione</string>
     <string name="unsnooze_chat_setting_title">Riattiva notifiche conversazione</string>
-    <string name="block_confirmation_title">"Bloccare <xliff:g id="DESTINATION">%s</xliff:g>?"</string>
+    <string name="block_confirmation_title">Bloccare <xliff:g id="destination">%s</xliff:g>\?</string>
     <string name="block_confirmation_message">"Continuerai a ricevere messaggi da questo numero ma non riceverai più notifiche. Questa conversazione verrà archiviata."</string>
     <string name="blocked_contacts_title">"Contatti bloccati"</string>
     <string name="tap_to_unblock_message">"SBLOCCA"</string>
@@ -392,9 +392,9 @@
     <string name="content_description_for_number_seven">"Sette"</string>
     <string name="content_description_for_number_eight">"Otto"</string>
     <string name="content_description_for_number_nine">"Nove"</string>
-    <string name="carrier_send_error">"Impossibile inviare il messaggio tramite <xliff:g id="CARRIERNAME">%1$s</xliff:g>. Errore <xliff:g id="ERRORCODE">%2$d</xliff:g>"</string>
-    <string name="carrier_send_error_unknown_carrier">"Impossibile inviare il messaggio tramite un operatore sconosciuto. Errore <xliff:g id="ERRORCODE">%1$d</xliff:g>"</string>
-    <string name="message_fwd">"Fwd: <xliff:g id="SUBJECT">%s</xliff:g>"</string>
+    <string name="carrier_send_error">Impossibile inviare il messaggio tramite <xliff:g id="carrierName">%1$s</xliff:g>. Errore <xliff:g id="errorCode">%2$d</xliff:g></string>
+    <string name="carrier_send_error_unknown_carrier">Impossibile inviare il messaggio tramite un operatore sconosciuto. Errore <xliff:g id="errorCode">%1$d</xliff:g></string>
+    <string name="message_fwd">Fwd: <xliff:g id="subject">%s</xliff:g></string>
     <string name="mms_failure_outgoing_service">"Messaggio non inviato: servizio non attivato nella rete"</string>
     <string name="mms_failure_outgoing_address">"Messaggio non inviato: indirizzo di destinazione non valido"</string>
     <string name="mms_failure_outgoing_corrupt">"Messaggio non inviato: messaggio non valido"</string>
@@ -457,7 +457,7 @@
     <string name="widget_conversation_name">"Messaggi"</string>
     <string name="widget_conversation_list_content_description">"Elenco conversazioni"</string>
     <string name="widget_picker_empty_text">Scrivi un nome o numero di telefono per selezionare una conversazione</string>
-    <string name="loading_conversations">"Caricamento conversazioni..."</string>
+    <string name="loading_conversations">Caricamento conversazioni</string>
     <string name="loading_messages">"Caricamento dei messaggi in corso"</string>
     <string name="view_more_conversations">"Visualizza altre conversazioni"</string>
     <string name="view_more_messages">"Mostra altri messaggi"</string>
@@ -482,4 +482,48 @@
     <string name="debug_sub_id_spinner_text" translatable="false">SUB Id</string>
     <string name="debug_mms_config_title" translatable="false">MMS Config</string>
     <string name="debug_mms_config_empty_value" translatable="false">Empty</string>
+    <plurals name="delete_messages_confirmation_dialog_title">
+        <item quantity="one">Cancellare questo messaggio?</item>
+        <item quantity="other">Cancellare questi %d messaggi?</item>
+    </plurals>
+    <plurals name="photos_saved">
+        <item quantity="one"><xliff:g id="quantity">%d</xliff:g> foto salvata</item>
+        <item quantity="other"><xliff:g id="quantity">%d</xliff:g> foto salvate</item>
+    </plurals>
+    <plurals name="videos_saved">
+        <item quantity="one"><xliff:g id="quantity">%d</xliff:g> video salvato</item>
+        <item quantity="other"><xliff:g id="quantity">%d</xliff:g> video salvati</item>
+    </plurals>
+    <string name="default_sms_app"><xliff:g id="app_name">%s</xliff:g></string>
+    <string name="message_details_debug_label">Debug</string>
+    <string name="conversation_segment_counter_multi"><xliff:g id="remaining" example="154">%1$d</xliff:g>/<xliff:g id="segments" example="2">%2$d</xliff:g></string>
+    <plurals name="conversation_segment_counter_content_description">
+        <item quantity="one"><xliff:g id="remaining" example="1">%1$d</xliff:g> carattere rimanente nel corrente segmento del messaggio, il messaggio sarà inviato diviso in <xliff:g id="segments" example="2">%2$d</xliff:g> messaggi SMS</item>
+        <item quantity="other"><xliff:g id="remaining" example="154">%1$d</xliff:g> caratteri rimanenti nel corrente segmento del messaggio, il messaggio sarà inviato diviso in <xliff:g id="segments" example="2">%2$d</xliff:g> messaggi SMS</item>
+    </plurals>
+    <plurals name="snooze_chat_dialog_title">
+        <item quantity="one">Silenzia conversazione</item>
+        <item quantity="other">Silenzia conversazioni</item>
+    </plurals>
+    <plurals name="snooze_chat_dialog_message">
+        <item quantity="one">Non riceverai notifiche da questa conversazione per il periodo selezionato.</item>
+        <item quantity="other">Non riceverai notifiche da queste conversazioni per il periodo selezionato.</item>
+    </plurals>
+    <plurals name="conversations_deleted">
+        <item quantity="one">Conversazione cancellata</item>
+        <item quantity="other">%d conversazioni cancellate</item>
+    </plurals>
+    <string name="conversation_message_selection_title">%d</string>
+    <plurals name="notification_more_conversations">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> ulteriore conversazione con nuovi messaggi</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> ulteriori conversazioni con nuovi messaggi</item>
+    </plurals>
+    <plurals name="conversation_segment_counter_single_content_description">
+        <item quantity="one"><xliff:g id="remaining" example="1">%1$d</xliff:g> carattere rimanente prima che il messaggio sia diviso in più SMS</item>
+        <item quantity="other"><xliff:g id="remaining" example="9">%1$d</xliff:g> caratteri rimanenti prima che il messaggio sia diviso in più SMS</item>
+    </plurals>
+    <plurals name="failed_to_delete_conversations">
+        <item quantity="one">Eliminazione della conversazione fallito</item>
+        <item quantity="other">Eliminazione di %d conversazioni fallito</item>
+    </plurals>
 </resources>
