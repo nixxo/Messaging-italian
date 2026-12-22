@@ -21,7 +21,7 @@
     <string name="action_settings">"Impostazioni"</string>
     <string name="sendButtonContentDescription">"Invia messaggio"</string>
     <string name="attachMediaButtonContentDescription">"Aggiungi un allegato"</string>
-    <string name="next">"Avanti"</string>
+    <string name="next">Prossimo</string>
     <string name="exit">"Esci"</string>
     <string name="settings">"Impostazioni"</string>
     <string name="sms_warning_title">SMS non è privato</string>
@@ -30,8 +30,8 @@
     <string name="set_default_sms_app_procedure">Imposta <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> come applicazione SMS predefinita in Impostazioni &gt; App &gt; <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> &gt; App SMS.</string>
     <string name="set_default_sms_app_procedure_description">Imposta <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> come applicazione SMS predefinita in Impostazioni, App, <xliff:g id="app_name" example="Messaging">%1$s</xliff:g>, App SMS.</string>
     <string name="missing_permissions_list">Ancora necessario: <xliff:g id="permissions" example="SMS, Contacts">%1$s</xliff:g></string>
-    <string name="enable_permission_procedure">Puoi modificare le autorizzazioni in Impostazioni &gt; Applicazioni &gt; <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> &gt; Autorizzazioni.</string>
-    <string name="enable_permission_procedure_description">Puoi modificare le autorizzazioni in Impostazioni, Applicazioni, <xliff:g id="app_name" example="Messaging">%1$s</xliff:g>, Autorizzazioni.</string>
+    <string name="enable_permission_procedure">Puoi modificare le autorizzazioni in Impostazioni &gt; App &gt; <xliff:g id="app_name" example="Messaging">%1$s</xliff:g> &gt; Autorizzazioni.</string>
+    <string name="enable_permission_procedure_description">Puoi modificare le autorizzazioni in Impostazioni, App, <xliff:g id="app_name" example="Messaging">%1$s</xliff:g>, Autorizzazioni.</string>
     <string name="contact_list_send_to_text">Invia a <xliff:g id="destination">%s</xliff:g></string>
     <string name="mediapicker_gallery_title">"Scegli foto"</string>
     <string name="conversation_message_select">Seleziona</string>
@@ -50,7 +50,7 @@
     <string name="conversation_copy_email_address_target">Copia indirizzo email <xliff:g id="email_address" example="name@example.com">%1$s</xliff:g></string>
     <string name="conversation_copy_address_target">Copia indirizzo <xliff:g id="address" example="1600 Amphitheatre Parkway">%1$s</xliff:g></string>
     <string name="conversation_attachment_open">Apri</string>
-    <string name="mediapicker_audio_title">"Registrazione audio"</string>
+    <string name="mediapicker_audio_title">Registra audio</string>
     <string name="mediapicker_contact_title">Scegli un contatto</string>
     <string name="conversation_media_picker_allow_camera">Consenti fotocamera</string>
     <string name="conversation_media_picker_add_more_content_description">Aggiungi foto o video</string>
@@ -143,7 +143,7 @@
     <string name="audio_recording_start_failed">"Impossibile registrare l\'audio. Riprova."</string>
     <string name="audio_recording_replay_failed">"Impossibile riprodurre l\'audio. Riprova."</string>
     <string name="new_chat_query_hint">Scrivi nome o numero di telefono</string>
-    <string name="recipient_selection_query_hint_more">Altri?</string>
+    <string name="recipient_selection_query_hint_more">Qualcun altro?</string>
     <string name="recipient_selection_selected_recipient_content_description"><xliff:g id="recipient">%1$s</xliff:g> destinatario selezionato</string>
     <string name="recipient_selection_remove_selected_recipient_content_description">Rimuovi <xliff:g id="recipient">%1$s</xliff:g></string>
     <string name="new_chat_sim_selector_prefix">Con:</string>
@@ -168,8 +168,8 @@
     <string name="unarchived_toast_message"><xliff:g id="count">%d</xliff:g> rimosse dall\'archivio</string>
     <string name="toast_after_setting_default_sms_app">"Messaggi impostato correttamente come app predefinita per gli SMS."</string>
     <plurals name="attachment_preview_close_content_description" formatted="false">
-        <item quantity="other">Elimina allegati</item>
-        <item quantity="one">Elimina allegato</item>
+        <item quantity="other">Scarta allegati</item>
+        <item quantity="one">Scarta allegato</item>
     </plurals>
     <string name="audio_attachment_content_description">"Allegato audio"</string>
     <string name="audio_play_content_description">"Riproduci allegato audio"</string>
@@ -252,7 +252,7 @@
     <string name="message_context_menu_view_details">"Visualizza dettagli"</string>
     <string name="message_context_menu_forward_message">"Inoltra"</string>
     <string name="message_details_title">"Dettagli messaggio"</string>
-    <string name="message_details_unavailable">I dettagli messaggio non sono disponibili.</string>
+    <string name="message_details_unavailable">I dettagli del messaggio non sono disponibili.</string>
     <string name="message_details_message_label">Messaggio</string>
     <string name="message_details_status_label">Stato</string>
     <string name="message_details_delivery_label">Consegna</string>
@@ -322,7 +322,7 @@
     <string name="camera_media_failure">"Impossibile caricare l\'immagine della fotocamera"</string>
     <string name="conversation_list_item_view_draft_message">"Bozza"</string>
     <string name="conversation_list_empty_text">"Le nuove conversazioni che inizi verranno elencate qui"</string>
-    <string name="archived_conversation_list_empty_text">"Le conversazioni archiviate vengono visualizzate qui"</string>
+    <string name="archived_conversation_list_empty_text">Le conversazioni archiviate verranno visualizzate qui</string>
     <string name="conversation_detail_no_selection_text">Nessuna conversazione selezionata</string>
     <string name="conversation_pane_title">Conversazione</string>
     <string name="conversation_list_first_sync_text">Caricamento conversazioni in corso…</string>
@@ -337,7 +337,7 @@
     <string name="conversation_list_search">Cerca</string>
     <string name="conversation_list_search_hint">Cerca</string>
     <string name="conversation_list_search_close">Chiudi ricerca</string>
-    <string name="conversation_list_search_clear">Pulisci ricerca</string>
+    <string name="conversation_list_search_clear">Cancella ricerca</string>
     <string name="conversation_list_search_conversations_header">Conversazioni</string>
     <string name="conversation_list_search_no_results">Nessun risultato</string>
     <string name="conversation_list_show_conversation_actions">Mostra azioni delle conversazioni per <xliff:g id="conversation">%1$s</xliff:g></string>
@@ -407,7 +407,7 @@
     <string name="share_cancel">"Annulla"</string>
     <string name="share_search">Cerca</string>
     <string name="share_search_hint">Cerca conversazioni</string>
-    <string name="share_search_clear">Pulisci ricerca</string>
+    <string name="share_search_clear">Cancella ricerca</string>
     <string name="share_selection_count">%1$d selezionati</string>
     <string name="share_selection_clear">Annulla selezione</string>
     <string name="share_selection_next">Prossimo</string>
@@ -416,7 +416,7 @@
     <string name="share_recent_show_more_action">Mostra di più</string>
     <string name="share_recent_show_less_action">Mostra meno</string>
     <string name="share_contacts_permission_title">Condividi con i tuoi contatti</string>
-    <string name="share_contacts_permission_rationale">Concedi accesso ai contatti per trovare velocemente persone che conosci e messaggiare con loro.</string>
+    <string name="share_contacts_permission_rationale">Concedi accesso ai contatti per trovare velocemente persone che conosci e inviare loro messaggi.</string>
     <string name="share_contacts_permission_action">Concedi accesso</string>
     <string name="share_dropped_content">Non è stato possibile aggiungere alcuni contenuti condivisi</string>
     <string name="share_no_shareable_content">Impossibile condividere contenuto</string>
@@ -447,7 +447,7 @@
     <string name="sim_selector_sheet_title">Invia da</string>
     <string name="sim_selector_item_selected">Selezionato</string>
     <string name="debug_emulated_sim_display_name">Debug SIM <xliff:g id="sim_slot_number">%s</xliff:g></string>
-    <string name="conversation_message_sim_annotation">da <xliff:g id="sim_name" example="SIM 2">%1$s</xliff:g></string>
+    <string name="conversation_message_sim_annotation">tramite <xliff:g id="sim_name" example="SIM 2">%1$s</xliff:g></string>
     <string name="conversation_send_sim_annotation">Invio con <xliff:g id="sim_name" example="SIM 2">%1$s</xliff:g></string>
     <string name="audio_record_view_content_description">"Tocca e tieni premuto per registrare l\'audio"</string>
     <string name="audio_record_stop_content_description">Ferma registrazione e allega audio</string>
@@ -483,8 +483,8 @@
     <string name="debug_mms_config_title" translatable="false">MMS Config</string>
     <string name="debug_mms_config_empty_value" translatable="false">Empty</string>
     <plurals name="delete_messages_confirmation_dialog_title">
-        <item quantity="one">Cancellare questo messaggio?</item>
-        <item quantity="other">Cancellare questi %d messaggi?</item>
+        <item quantity="one">Eliminare questo messaggio?</item>
+        <item quantity="other">Eliminare questi %d messaggi?</item>
     </plurals>
     <plurals name="photos_saved">
         <item quantity="one"><xliff:g id="quantity">%d</xliff:g> foto salvata</item>
@@ -498,8 +498,8 @@
     <string name="message_details_debug_label">Debug</string>
     <string name="conversation_segment_counter_multi"><xliff:g id="remaining" example="154">%1$d</xliff:g>/<xliff:g id="segments" example="2">%2$d</xliff:g></string>
     <plurals name="conversation_segment_counter_content_description">
-        <item quantity="one"><xliff:g id="remaining" example="1">%1$d</xliff:g> carattere rimanente nel corrente segmento del messaggio, il messaggio sarà inviato diviso in <xliff:g id="segments" example="2">%2$d</xliff:g> messaggi SMS</item>
-        <item quantity="other"><xliff:g id="remaining" example="154">%1$d</xliff:g> caratteri rimanenti nel corrente segmento del messaggio, il messaggio sarà inviato diviso in <xliff:g id="segments" example="2">%2$d</xliff:g> messaggi SMS</item>
+        <item quantity="one"><xliff:g id="remaining" example="1">%1$d</xliff:g> carattere rimanente nel segmento corrente del messaggio, il messaggio sarà inviato diviso in <xliff:g id="segments" example="2">%2$d</xliff:g> messaggi SMS</item>
+        <item quantity="other"><xliff:g id="remaining" example="154">%1$d</xliff:g> caratteri rimanenti nel segmento corrente del messaggio, il messaggio sarà inviato diviso in <xliff:g id="segments" example="2">%2$d</xliff:g> messaggi SMS</item>
     </plurals>
     <plurals name="snooze_chat_dialog_title">
         <item quantity="one">Silenzia conversazione</item>
