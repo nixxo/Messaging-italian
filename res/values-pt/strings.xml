@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <!-- 
     Copyright (C) 2015 The Android Open Source Project
 
@@ -13,10 +13,7 @@
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
- -->
-
-<resources xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+ --><resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name" msgid="3062916848713424329">"Mensagens"</string>
     <string name="share_intent_label" msgid="6920483598866144717">"Mensagens"</string>
     <string name="share_intent_activity_label" msgid="2939454246983196756">"Selecionar uma conversa"</string>
@@ -36,16 +33,16 @@
     <string name="posted_just_now" msgid="6632467048088811568">"Há pouco"</string>
     <string name="posted_now" msgid="867560789350406701">"Agora"</string>
     <plurals name="num_minutes_ago" formatted="false" msgid="4085627474543076735">
-      <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> min</item>
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> min</item>
+        <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> min</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> min</item>
     </plurals>
     <plurals name="num_hours_ago" formatted="false" msgid="8010868301590914325">
-      <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> horas</item>
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> horas</item>
+        <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> horas</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> horas</item>
     </plurals>
     <plurals name="num_days_ago" formatted="false" msgid="8753803762044567843">
-      <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> dias</item>
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> dias</item>
+        <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> dias</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> dias</item>
     </plurals>
     <string name="class_0_message_activity" msgid="4603850264073169854">"Mensagem classe 0"</string>
     <string name="save" msgid="5081141452059463572">"Salvar"</string>
@@ -74,14 +71,14 @@
     <string name="notification_send_failures_line1_singular" msgid="6783835440207655217">"Mensagem não enviada"</string>
     <string name="notification_send_failures_line1_plural" msgid="7228944748028969272">"Algumas mensagens não foram enviadas no app Mensagens"</string>
     <plurals name="notification_send_failures" formatted="false" msgid="6938919932879650691">
-      <item quantity="one"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
+        <item quantity="one"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
     </plurals>
     <string name="notification_download_failures_line1_singular" msgid="4424772073720626885">"Download da mensagem não realizado"</string>
     <string name="notification_download_failures_line1_plural" msgid="1697982467160426345">"Não foi feito o download de algumas mensagens no app Mensagens"</string>
     <plurals name="notification_download_failures" formatted="false" msgid="5341490525457911398">
-      <item quantity="one"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
-      <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
+        <item quantity="one"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
+        <item quantity="other"><xliff:g id="MESSAGES_1">%d</xliff:g> mensagens em <xliff:g id="CONVERSATIONS">%d</xliff:g> conversas</item>
     </plurals>
     <string name="notification_emergency_send_failure_line1" msgid="6311715277789488996">"Mensagem para <xliff:g id="NUMBER">%1$s</xliff:g> não enviada"</string>
     <string name="notification_emergency_send_failure_line2" msgid="6461481033351036996">"Faça uma chamada de voz para os serviços de emergência. Não foi possível entregar sua mensagem de texto para <xliff:g id="NUMBER">%1$s</xliff:g> no momento."</string>
@@ -99,8 +96,8 @@
     <string name="delete_message_confirmation_dialog_text" msgid="3952533622691031375">"Esta ação não pode ser desfeita."</string>
     <string name="delete_message_confirmation_button" msgid="3888584614972573382">"Excluir"</string>
     <plurals name="delete_conversations_confirmation_dialog_title" formatted="false" msgid="2285567882353326800">
-      <item quantity="one">Excluir estas conversas?</item>
-      <item quantity="other">Excluir estas conversas?</item>
+        <item quantity="one">Excluir estas conversas?</item>
+        <item quantity="other">Excluir estas conversas?</item>
     </plurals>
     <string name="delete_conversation_confirmation_button" msgid="744574085809600863">"Excluir"</string>
     <string name="delete_conversation_decline_button" msgid="5470021965641900456">"Cancelar"</string>
@@ -114,16 +111,16 @@
     <string name="notification_download_mms" msgid="6206807985355359528">"Download"</string>
     <string name="notification_reply_prompt" msgid="1836023392294480241">"Responder"</string>
     <plurals name="wearable_participant_count" formatted="false" msgid="3037889420270036143">
-      <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> participantes</item>
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> participantes</item>
+        <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> participantes</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> participantes</item>
     </plurals>
     <string name="unknown_self_participant" msgid="3186565052350548852">"Eu"</string>
     <string name="archived_toast_message" msgid="8109348891515322512">"<xliff:g id="COUNT">%d</xliff:g> arquivada(s)"</string>
     <string name="unarchived_toast_message" msgid="5010777423084203833">"<xliff:g id="COUNT">%d</xliff:g> desarquivada(s)"</string>
     <string name="toast_after_setting_default_sms_app" msgid="2923745971897322476">"O app Mensagens foi definido como o app padrão de SMS."</string>
     <plurals name="attachment_preview_close_content_description" formatted="false" msgid="5631719319690969981">
-      <item quantity="one">Descartar anexos</item>
-      <item quantity="other">Descartar anexos</item>
+        <item quantity="one">Descartar anexos</item>
+        <item quantity="other">Descartar anexos</item>
     </plurals>
     <string name="audio_attachment_content_description" msgid="499334244765270108">"Anexo de áudio"</string>
     <string name="audio_play_content_description" msgid="4932509227281251607">"Reproduzir anexo de áudio"</string>
@@ -146,28 +143,28 @@
     <string name="camera_switch_camera_facing" msgid="1566112129296559159">"Alternar entre câmera frontal e traseira"</string>
     <string name="photo_view_activity_title" msgid="6556006393051918135">"Fotos do app Mensagens"</string>
     <plurals name="photos_saved_to_album" formatted="false" msgid="7529478299745446838">
-      <item quantity="one"><xliff:g id="QUANTITY_2">%d</xliff:g> fotos salvas no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> fotos salvas no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_2">%d</xliff:g> fotos salvas no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> fotos salvas no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="videos_saved_to_album" formatted="false" msgid="6821121808257576788">
-      <item quantity="one"><xliff:g id="QUANTITY_2">%d</xliff:g> vídeos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> vídeos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_2">%d</xliff:g> vídeos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> vídeos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_album" formatted="false" msgid="8407480699515308929">
-      <item quantity="one"><xliff:g id="QUANTITY_2">%d</xliff:g> anexos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
-      <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> anexos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_2">%d</xliff:g> anexos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_2">%d</xliff:g> anexos salvos no álbum \"<xliff:g id="ALBUMNAME_3">%s</xliff:g>\"</item>
     </plurals>
     <plurals name="attachments_saved_to_downloads" formatted="false" msgid="1886864019411801995">
-      <item quantity="one"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos em \"Downloads\"</item>
-      <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos em \"Downloads\"</item>
+        <item quantity="one"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos em \"Downloads\"</item>
+        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos em \"Downloads\"</item>
     </plurals>
     <plurals name="attachments_saved" formatted="false" msgid="6925000482183379648">
-      <item quantity="one"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos</item>
-      <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos</item>
+        <item quantity="one"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos</item>
+        <item quantity="other"><xliff:g id="QUANTITY_1">%d</xliff:g> anexos salvos</item>
     </plurals>
     <plurals name="attachment_save_error" formatted="false" msgid="2068837227090109833">
-      <item quantity="one">Não foi possível salvar <xliff:g id="QUANTITY_1">%d</xliff:g> anexos</item>
-      <item quantity="other">Não foi possível salvar <xliff:g id="QUANTITY_1">%d</xliff:g> anexos</item>
+        <item quantity="one">Não foi possível salvar <xliff:g id="QUANTITY_1">%d</xliff:g> anexos</item>
+        <item quantity="other">Não foi possível salvar <xliff:g id="QUANTITY_1">%d</xliff:g> anexos</item>
     </plurals>
     <string name="attachment_file_description" msgid="3056972820372291694">"Anexo MMS salvo"</string>
     <string name="settings_activity_title" msgid="3380813834835334258">"Configurações"</string>
@@ -185,7 +182,7 @@
     <string name="group_mms_pref_title" msgid="6553612309209383106">"Mensagens em grupo"</string>
     <string name="sms_disabled_pref_title" msgid="6352764741524717132">"App de SMS padrão"</string>
     <!-- no translation found for default_sms_app (3907546126124760465) -->
-    <skip />
+    <skip/>
     <string name="mms_phone_number_pref_title" msgid="5445275222817760638">"Seu número de telefone"</string>
     <string name="unknown_phone_number_pref_display_value" msgid="5191326096424554297">"Desconhecido"</string>
     <string name="send_sound_pref_title" msgid="6284747469983942370">"Sons de mensagem de saída"</string>
@@ -226,8 +223,8 @@
     <string name="failed_loading_vcard" msgid="7711070643740368402">"Falha ao carregar o cartão de visita"</string>
     <string name="vcard_tap_hint" msgid="4940284329175200952">"Ver cartão de visita"</string>
     <plurals name="vcard_multiple_display_name" formatted="false" msgid="2884224435488996028">
-      <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> contatos</item>
-      <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> contatos</item>
+        <item quantity="one"><xliff:g id="COUNT_1">%d</xliff:g> contatos</item>
+        <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> contatos</item>
     </plurals>
     <string name="vcard_detail_activity_title" msgid="591540798943754991">"Cartões de visita"</string>
     <string name="vcard_detail_birthday_label" msgid="7196021537629120021">"Aniversário"</string>
@@ -322,4 +319,11 @@
     <string name="video_attachment_limit_exceeded_when_sending" msgid="8545536951461996462">"Você só pode enviar um vídeo por mensagem. Remova os vídeos adicionais e tente novamente."</string>
     <string name="attachment_limit_reached_send_anyway" msgid="2348790618093735551">"Enviar mesmo assim"</string>
     <string name="conversation_creation_failure" msgid="8597624563218724441">"Não foi possível iniciar a conversa"</string>
+    <string name="email_sms_mms_dump_file_subject" translatable="false">SMS dump file</string>
+    <string name="email_sms_mms_dump_file_chooser_title" translatable="false">Email SMS dump</string>
+    <string name="load_sms_mms_from_dump_file_dialog_title" translatable="false">Load dump file</string>
+    <string name="email_sms_mms_from_dump_file_dialog_title" translatable="false">Email dump file</string>
+    <string name="debug_sub_id_spinner_text" translatable="false">SUB Id</string>
+    <string name="debug_mms_config_title" translatable="false">MMS Config</string>
+    <string name="debug_mms_config_empty_value" translatable="false">Empty</string>
 </resources>
