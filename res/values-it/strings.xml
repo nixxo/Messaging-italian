@@ -128,7 +128,7 @@
     <string name="action_unarchive">Annulla archiviazione</string>
     <string name="action_pin">Fissa</string>
     <string name="action_unpin">Annulla fissaggio</string>
-    <string name="action_add_contact">Aggiungi contatto</string>
+    <string name="action_add_contact">Aggiungi al contatto</string>
     <string name="action_download">Scarica</string>
     <string name="action_send">Invia</string>
     <string name="action_delete_message">Elimina</string>
@@ -290,7 +290,7 @@
     <string name="notifications_enabled_conversation_pref_title">Notifiche</string>
     <string name="mms_attachment_limit_reached">Limite di allegati raggiunto</string>
     <string name="add_contact_confirmation_dialog_title">Aggiungere a Contatti?</string>
-    <string name="add_contact_confirmation">Aggiungi contatto</string>
+    <string name="add_contact_confirmation">Aggiungi al contatto</string>
     <string name="compose_message_view_subject_hint_text">Oggetto</string>
     <string name="subject_dialog_title">Oggetto</string>
     <string name="conversation_show_subject_field">Mostra campo oggetto</string>
