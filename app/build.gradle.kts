@@ -63,6 +63,7 @@ android {
     defaultConfig {
         versionCode = 20000000 + 19
         versionName = "19"
+        applicationId = "io.github.nixxo.gos.messaging"
         minSdk = 36
         targetSdk = 37
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -138,6 +139,7 @@ android {
                 "../proguard.flags",
                 "../proguard-release.flags",
             )
+            resValue("string", "app_name", "Messaging IT")
 
             if (useKeystoreProperties) {
                 signingConfig = signingConfigs.getByName("release")
@@ -146,7 +148,7 @@ android {
 
         getByName("debug") {
             applicationIdSuffix = ".debug"
-            resValue("string", "app_name", "Messaging d")
+            resValue("string", "app_name", "Messaging IT d")
             enableUnitTestCoverage = true
             enableAndroidTestCoverage = true
         }
@@ -155,7 +157,7 @@ android {
             initWith(getByName("release"))
             applicationIdSuffix = ".debug"
             matchingFallbacks += listOf("release")
-            resValue("string", "app_name", "Messaging d")
+            resValue("string", "app_name", "Messaging IT d")
             signingConfig = signingConfigs.getByName("debug")
         }
     }
@@ -189,6 +191,21 @@ android {
 
     lint {
         abortOnError = false
+    }
+}
+
+/*
+ * Localization fork versioning: inherit the upstream release number and append the
+ * localization revision.
+ */
+android {
+    defaultConfig {
+        val upstreamVersionCode = requireNotNull(versionCode)
+        val upstreamVersion = upstreamVersionCode - 20000000
+        val modVersion = 1
+
+        versionCode = upstreamVersion * 100 + modVersion
+        versionName = "$upstreamVersion-it.$modVersion"
     }
 }
 

@@ -9,6 +9,7 @@
 .externalNativeBuild
 .cxx
 keystore.properties
+*.jks
 *.keystore
 local.properties
 /lib/build

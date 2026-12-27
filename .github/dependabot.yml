@@ -4,11 +4,11 @@ updates:
     directory: "/"
     schedule:
       interval: daily
-    target-branch: main
+    target-branch: ita-loc
     open-pull-requests-limit: 20
   - package-ecosystem: gradle
     directory: "/"
     schedule:
       interval: daily
-    target-branch: main
+    target-branch: ita-loc
     open-pull-requests-limit: 20
