@@ -331,13 +331,6 @@
     <string name="conversation_list_status_notifications_off">Notifiche disattivate</string>
     <string name="conversation_list_status_snoozed">Silenziate</string>
     <string name="conversation_list_status_work_profile">Profilo di lavoro</string>
-    <string name="conversation_list_status_archived">Archiviate</string>
-    <string name="conversation_list_search">Cerca</string>
-    <string name="conversation_list_search_hint">Cerca</string>
-    <string name="conversation_list_search_close">Chiudi ricerca</string>
-    <string name="conversation_list_search_clear">Cancella ricerca</string>
-    <string name="conversation_list_search_conversations_header">Conversazioni</string>
-    <string name="conversation_list_search_no_results">Nessun risultato</string>
     <string name="conversation_list_show_conversation_actions">Mostra le azioni della conversazione per <xliff:g id="conversation">%1$s</xliff:g></string>
     <string name="conversation_list_toggle_selection">Attiva/disattiva selezione per <xliff:g id="contact">%1$s</xliff:g></string>
     <string name="conversation_list_snippet_picture">Immagine</string>
